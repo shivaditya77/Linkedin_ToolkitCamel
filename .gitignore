@@ -1,0 +1,16 @@
+# Python virtual environment
+venv/
+
+# Environment variables / secrets
+api.env
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store

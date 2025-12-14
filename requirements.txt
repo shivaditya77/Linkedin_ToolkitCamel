@@ -1,0 +1,6 @@
+streamlit
+python-dotenv
+camel-ai
+requests
+groq
+pandas
